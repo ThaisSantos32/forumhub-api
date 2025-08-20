@@ -21,8 +21,6 @@ public class Usuario implements UserDetails {
 
     private String senha;
 
-    // Outros campos (nome, email, etc.) podem ser adicionados aqui
-
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
         return List.of(); // Retorna uma lista vazia (sem roles específicas)

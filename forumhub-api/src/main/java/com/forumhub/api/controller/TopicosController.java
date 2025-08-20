@@ -18,6 +18,9 @@ import java.net.URI;
 @RequestMapping("/topicos")
 public class TopicosController {
 
+
+    // https://chatgpt.com/share/68a64a30-0d10-800c-b76f-ded20472a9ab
+    // Usar injeção de dependência via Construtor/Setter assim como AutenticacaoController, evitar usar @AutoWired direto
     @Autowired
     private TopicoRepository repository;
 

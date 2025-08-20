@@ -32,6 +32,8 @@ public class AutenticacaoController {
         this.passwordEncoder = passwordEncoder;
     }
 
+
+    // Usar um DTO e adicionar validações para garantir que o Login/Senha não são inválidos
     @PostMapping
     public String efetuarLogin(@RequestBody Usuario usuario) {
         var authenticationToken = new UsernamePasswordAuthenticationToken(
